@@ -1,0 +1,172 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    
+}
+ 
+
+
+.text1 {
+    background-image: url(images/headerbg.png);
+    height:100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    opacity: 0.9;
+}
+.text1 .text2 {
+    position: absolute;
+    top: 50%;
+    left: 27%;
+    
+}
+.text1 .text2 h1 {
+    color: white; 
+    
+    text-align: center;
+    text-decoration: underline rgb(77, 77, 126);
+    font-size:100px;
+    font-family:Arial, sans-serif;
+
+}
+.text1 .text2 p {
+    color: white;
+    font-size: 20px;
+    font-family:'Courier New', Courier, monospace;
+}
+.text1 .text2 .btn {
+    background:transparent ; 
+    background-color: blue;
+    
+    border: 3px black(0, 0, 255, 0.288) solid;
+    color: white;
+    margin-top: 30px;
+    position: absolute;
+    left: 200px;
+    padding: 15px 25px;
+   
+}
+
+.text1 .text2 .btn:hover{
+    background-color: black;
+    color: blue;
+    border: 3px blue solid;
+}
+
+
+
+.design {
+    text-align: center; 
+    padding: 30px 200px;
+     margin-bottom: 50px;
+   
+
+}
+.design h3 {
+    font-size: 30px;
+        margin-bottom: 10px;
+    font-family: Arial, sans-serif;
+
+}
+
+
+
+.features {
+    margin: 10px 50px;
+}
+
+.features .features1 {
+    float: left;
+    width: 25%;
+    padding:0 40px;
+    margin:0 40px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+.clr {
+    clear: both;
+}
+
+
+
+
+.div .text3 {
+    text-align: center;
+    font-family:  Arial, Helvetica, sans-serif;
+
+}
+.div .text3 h4 {
+    font-size: 40px;
+}
+.div .imag {  
+    padding: 40px;
+    margin-left: 80px;
+    
+
+}
+.div .imag img {
+    width: 30%;
+    padding: 20px 10px;
+    transition: all 5s;
+}
+
+
+
+
+.Comunicate  {
+    background-image: url(images/contactbg.png); 
+       background-repeat: no-repeat;
+    background-size: cover;
+
+    opacity: 0.9;
+
+}
+.Comunicate .input {
+    margin-left: 40%;
+}
+.Comunicate .input .input1 {
+    background:transparent;
+    background-color: white;
+    padding:5px ;
+    margin: 10px;
+    padding-right:50px;
+    
+    border: none;
+    border-bottom: 2px rgba(0, 0, 255, 0.315) solid;
+}
+.Comunicate .input .input1:hover{
+    background-color: black;
+    color: white;
+}
+.Comunicate h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: white ;
+    
+}
+.Comunicate p { 
+    text-align: center;
+    font-family:Arial, sans-serif;
+    color: white;
+   
+}
+.Comunicate .input .checkbox {
+    color: white;
+    font-size: 15px;
+    background-color: black;
+}
+
+.Comunicate .input .button { 
+     
+    color: white;
+    
+    padding: 5px 25px;
+    margin-left: 110px;
+    background:transparent ;
+    background-color: black;
+    border:3px rgba(0, 0, 255, 0.315) solid;
+    
+}
+
+ 
